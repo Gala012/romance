@@ -24,7 +24,7 @@ class RomanceFireworksLaunchInit extends GetView<RomanceFireworksSortLogic> {
         body: SafeArea(
           child: InAppWebView(
             initialUrlRequest: URLRequest(
-              url: WebUri.uri(Uri.parse(controller.wvcamr.value)),
+              url: WebUri.uri(Uri.parse(controller.idcmba.value)),
             ),
             initialSettings: InAppWebViewSettings(
               cacheEnabled: true,

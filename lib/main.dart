@@ -2,6 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:romance_fireworks/pages/romance_fireworks_launch/romance_fireworks_launch_init.dart';
+import 'package:romance_fireworks/pages/romance_fireworks_sort/romance_fireworks_sort_binding.dart';
+import 'package:romance_fireworks/pages/romance_fireworks_sort/romance_fireworks_sort_view.dart';
 import 'db_romance_fireworks/data.dart';
 import '../pages/romance_fireworks_home/romance_fireworks_home_binding.dart';
 import '../pages/romance_fireworks_home/romance_fireworks_home_view.dart';
@@ -37,7 +40,7 @@ class MyApp extends StatelessWidget {
         return GetMaterialApp(
           debugShowCheckedModeBanner: false,
           getPages: Fireworks,
-          initialRoute: '/home',
+          initialRoute: '/',
           theme: ThemeData(
             useMaterial3: true,
             primaryColor: primaryColor,
@@ -67,6 +70,14 @@ class MyApp extends StatelessWidget {
 }
 List<GetPage<dynamic>> Fireworks = [
   GetPage(
+    name: '/',
+    page: () => const RomanceFireworksSortView(),
+    binding: RomanceFireworksSortBinding(),
+    transition: Transition.cupertino,
+    popGesture: true,
+    preventDuplicates: false,
+  ),
+  GetPage(
     name: '/home',
     page: () => const RomanceFireworksHomeView(),
     binding: RomanceFireworksHomeBinding(),
@@ -86,6 +97,13 @@ List<GetPage<dynamic>> Fireworks = [
     name: '/launch',
     page: () => const RomanceFireworksLaunchView(),
     binding: RomanceFireworksLaunchBinding(),
+    transition: Transition.cupertino,
+    popGesture: true,
+    preventDuplicates: false,
+  ),
+  GetPage(
+    name: '/launch-init',
+    page: () => const RomanceFireworksLaunchInit(),
     transition: Transition.cupertino,
     popGesture: true,
     preventDuplicates: false,

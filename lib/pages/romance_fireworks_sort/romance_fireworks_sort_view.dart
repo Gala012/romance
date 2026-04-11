@@ -11,8 +11,8 @@ class RomanceFireworksSortView extends GetView<RomanceFireworksSortLogic> {
     return Scaffold(
       body: Center(
         child: Obx(
-          () => controller.gesimbf.value
-              ? const CircularProgressIndicator(color: Colors.blueAccent)
+          () => controller.ujtx.value
+              ? const CircularProgressIndicator(color: Colors.white)
               : buildError(),
         ),
       ),
@@ -26,7 +26,7 @@ class RomanceFireworksSortView extends GetView<RomanceFireworksSortLogic> {
         children: [
           IconButton(
             onPressed: () {
-              controller.ociltz();
+              controller.jfqx();
             },
             icon: const Icon(
               Icons.restart_alt,
